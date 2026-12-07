@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modern Fashion — Batch Studio</title>
+  <style>
+    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#292821;background:#f4f2ed;font-synthesis:none}*{box-sizing:border-box}body{margin:0}header{padding:26px max(22px,calc((100vw - 1200px)/2));background:#23231f;color:#f8f6f0;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:14px}.mark{width:42px;height:42px;border:1px solid #c9ab7b;border-radius:50%;display:grid;place-items:center;color:#e3c697;font-size:21px}.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#c9ab7b}.brand h1{font-family:Georgia,serif;font-weight:400;font-size:24px;margin:3px 0 0}.status{font-size:13px;color:#d4d0c7}main{max-width:1200px;margin:30px auto;padding:0 22px 48px;display:grid;grid-template-columns:minmax(320px,390px) 1fr;gap:20px}.card{background:#fff;border:1px solid #e8e4dc;border-radius:16px;padding:22px;box-shadow:0 8px 30px #2928210a}.card h2{font-family:Georgia,serif;font-weight:400;font-size:23px;margin:0 0 6px}.sub{color:#77756f;font-size:13px;line-height:1.55;margin:0 0 18px}.field{display:block;margin:15px 0}.field span{font-size:12px;font-weight:650;display:block;margin-bottom:7px}.field small{color:#828078;font-weight:400}.field input,.field select{width:100%;border:1px solid #dcd8ce;border-radius:9px;padding:11px 12px;font:inherit;font-size:14px;background:#fff;color:#292821;outline:none}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hint{background:#f6f3ed;color:#6c675e;border-radius:9px;padding:12px;font-size:12px;line-height:1.55;margin:17px 0}.button{border:0;border-radius:9px;width:100%;padding:12px 14px;background:#292821;color:white;font:inherit;font-weight:650;cursor:pointer;transition:.18s}.button:hover{background:#464238}.button:disabled{opacity:.5;cursor:wait}.button.secondary{background:#eeeae1;color:#39362f}.button.secondary:hover{background:#e2ddd2}.button.primary{background:#876a3e}.button.primary:hover{background:#6f552f}.session-actions{display:grid;gap:9px}.button[hidden]{display:none}.right{display:grid;gap:20px;align-content:start}.summary{display:flex;gap:24px;align-items:center}.metric strong{display:block;font:27px Georgia,serif}.metric span{font-size:12px;color:#77756f}.divider{height:36px;border-left:1px solid #e8e4dc}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.tag{padding:6px 9px;border-radius:20px;background:#f3efe7;color:#756447;font-size:11px;white-space:nowrap}.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:16px}.product{display:flex;align-items:center;gap:9px;border:1px solid #ebe7df;border-radius:9px;padding:9px 10px;background:#fcfbf9;cursor:pointer}.product:has(input:checked){border-color:#c3ad89;background:#fbf8f2}.product input{appearance:none;flex:none;width:21px;height:21px;border:2px solid #bcb7ad;border-radius:50%;margin:0;cursor:pointer;display:grid;place-items:center}.product input:checked{border-color:#8c7046;background:#8c7046;box-shadow:inset 0 0 0 5px #fff}.product input:disabled{opacity:.5;cursor:default}.product b{font:17px Georgia,serif}.product span{display:block;color:#77756f;font-size:11px;margin-top:3px}.progress-wrap{margin:17px 0 12px}.progress-label{display:flex;justify-content:space-between;color:#77756f;font-size:12px;margin-bottom:7px}.progress{height:7px;background:#efede8;border-radius:9px;overflow:hidden}.progress i{height:100%;width:0;display:block;background:#9c7d4d;transition:width .25s}.logs{background:#22221f;color:#d6d3cb;border-radius:10px;padding:14px;min-height:145px;max-height:300px;overflow:auto;font:12px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap}.results{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.results a{color:#725a36;font-size:12px;text-decoration:none;padding:6px 9px;background:#f6f3ed;border-radius:7px}.results a:hover{text-decoration:underline}.muted{color:#85827a;font-size:13px}.model-list{color:#77756f;font-size:12px;margin-top:14px}.downloads{max-height:230px;overflow:auto}@media(max-width:820px){header{padding:19px 16px}.status{display:none}main{grid-template-columns:1fr;padding:0 14px;margin:18px auto}.card{padding:18px}.products{grid-template-columns:repeat(auto-fill,minmax(83px,1fr))}}
+  </style>
+</head>
+<body>
+  <header><div class="brand"><div class="mark">✳</div><div><div class="eyebrow">SERPANOK FOLK · BATCH STUDIO</div><h1>Modern fashion фотосессия</h1></div></div><div class="status" id="server-status">Подключаемся</div></header>
+  <main>
+    <section class="card">
+      <h2>Новый пакет</h2><p class="sub">Отправка серии в OpenAI Batch. Пакет выполняется на стороне OpenAI, поэтому компьютер можно выключить после отправки.</p>
+      <label class="field"><span>OpenAI API ключ <small>можно оставить пустым, если он в .env</small></span><input id="api-key" type="password" autocomplete="off" placeholder="sk-…"></label>
+      <label class="field"><span>Модель Batch</span><select id="model"><option value="gpt-image-2.5-sunburst">GPT Image 2.5 Sunburst · точное редактирование</option></select></label>
+      <div class="row"><label class="field"><span>Качество</span><select id="quality"><option value="medium">Medium</option><option value="high">High</option><option value="low">Low</option></select></label><label class="field"><span>Кадров на изделие</span><select id="shots"><option value="3">3 · три отдельных ракурса</option><option value="1">1 · пробный кадр</option></select></label></div>
+      <label class="field"><span>С какой модели начать цикл</span><select id="start-model"></select></label>
+      <div class="hint">Batch даёт скидку около 50% к стандартной обработке; срок — до 24 часов. Для каждого изделия случайно выбирается одна современная локация, она сохраняется для всей серии. Фото: PNG 1080 × 1350 px.</div>
+      <div class="session-actions">
+        <button class="button primary" id="start">Отправить новый Batch</button>
+        <button class="button primary" id="continue" hidden>Продолжить подготовку пакета</button>
+        <button class="button" id="check" hidden>Проверить статус Batch</button>
+        <button class="button primary" id="download" hidden>Скачать готовые изображения</button>
+        <button class="button secondary" id="reset" hidden>Сбросить сессию</button>
+      </div>
+    </section>
+    <div class="right">
+      <section class="card"><div class="section-head"><div><h2>Изделия для генерации</h2><p class="sub" style="margin-bottom:0">Папки с фото в A20 Machine. Все изображения папки передаются как референсы изделия.</p></div><span class="tag" id="prompt-status">Проверяем промпт</span></div>
+        <div class="summary" style="margin-top:19px"><div class="metric"><strong id="garment-count">—</strong><span>изделий</span></div><div class="divider"></div><div class="metric"><strong id="model-count">—</strong><span>моделей с фото</span></div><div class="divider"></div><div class="metric"><strong id="photo-count">—</strong><span>фото изделий</span></div></div>
+        <div class="products" id="products"><span class="muted">Загружаем папки…</span></div><div class="model-list" id="model-list"></div>
+      </section>
+      <section class="card"><div class="section-head"><div><h2>Состояние Batch</h2><p class="sub" style="margin-bottom:0" id="job-state">Ожидает отправки</p></div><span class="tag">Сессия сохраняется в result2</span></div>
+        <div class="progress-wrap"><div class="progress-label"><span id="progress-text">0 из 0 запросов</span><span id="percent">0%</span></div><div class="progress"><i id="bar"></i></div></div>
+        <div class="logs" id="logs">Здесь появятся ID пакета, статус и сообщения об ошибках.</div>
+      </section>
+      <section class="card"><h2>Файлы в result2</h2><p class="sub">Загрузки появляются после нажатия «Скачать готовые изображения». Старый results остаётся отдельным.</p><div class="results downloads" id="results"></div></section>
+    </div>
+  </main>
+  <script>
+    const $=id=>document.getElementById(id);let lastLogCount=-1,lastPhase='',catalogData=null,selectionSave=Promise.resolve();
+    function showError(text){$('job-state').textContent=text}
+    async function post(url,body={}){const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const data=await r.json();if(!r.ok)throw new Error(data.detail||'Не удалось выполнить действие');return data}
+    const keyBody=()=>({api_key:$('api-key').value||null});
+    async function loadCatalog(){const [r,sr]=await Promise.all([fetch('/api/catalog'),fetch('/api/status')]);const data=await r.json();const session=await sr.json();catalogData=data;
+      $('garment-count').textContent=data.garments.length;$('model-count').textContent=data.models.length;$('photo-count').textContent=data.garments.reduce((n,g)=>n+g.photos,0);
+      $('prompt-status').textContent=data.prompt_found?`Промпт: ${data.prompt_name}`:'Новый промпт не найден';$('products').innerHTML=data.garments.length?data.garments.map(g=>`<label class="product"><input class="garment-check" type="checkbox" value="${g.number}" ${g.selected?'checked':''}><span><b>№ ${g.number}</b><span>${g.photos} фото</span></span></label>`).join(''):'<span class="muted">Нет фото в A20 Machine.</span>';
+      $('model-list').textContent=data.models.length?'Цикл моделей: '+data.models.map(m=>`${m.number} (${m.photos} фото)`).join(' → '):'Нет фото в machine models.';
+      $('start-model').innerHTML=data.models.map(m=>`<option value="${m.number}">Модель ${m.number}</option>`).join('');
+      $('results').innerHTML=data.outputs?.length?data.outputs.map(x=>`<a href="${x.url}" target="_blank" rel="noopener">${x.label}</a>`).join(''):'<span class="muted">Пока нет PNG-файлов.</span>';
+      document.querySelectorAll('.garment-check').forEach(box=>box.addEventListener('change',saveSelection));renderControls(session);
+    }
+    function saveSelection(){const selected=[...document.querySelectorAll('.garment-check:checked')].map(x=>x.value);selectionSave=selectionSave.then(()=>post('/api/selection',{selected_garments:selected})).catch(async e=>{showError(e.message);await loadCatalog()});return selectionSave}
+    function renderControls(s){const terminal=['completed','failed','expired','cancelled'];const remote=!!s.batch_id;const uncertain=['interrupted','submission_unknown','failed'].includes(s.phase)&&!remote;
+      $('start').hidden=s.phase!=='idle';$('continue').hidden=!uncertain;$('check').hidden=!(remote||uncertain);$('download').hidden=!(remote&&terminal.includes(s.batch_status)&&(!!s.batch_output_file_id||!!s.batch_error_file_id)&&!s.downloaded);
+      const activeRemote=remote&&!terminal.includes(s.batch_status);$('reset').hidden=s.running||activeRemote||(s.phase==='idle'&&s.selected_garments===null);$('start').disabled=s.running;
+      document.querySelectorAll('.garment-check').forEach(box=>box.disabled=s.phase!=='idle');
+    }
+    async function poll(){try{const r=await fetch('/api/status');const s=await r.json();$('server-status').textContent=s.running?'Готовится пакет':'Приложение готово';const names={idle:'Ожидает отправки',preparing:'Подготавливаю и отправляю Batch…',interrupted:'Подготовка прервалась — можно продолжить',submission_unknown:'Проверяем, был ли Batch принят',submitted:`Batch ${s.batch_status||'отправлен'}`,completed:'Batch готов — скачайте изображения',downloaded:'Изображения сохранены в result2',partial:'Часть изображений сохранена; есть ошибки',failed:'Ошибка отправки — сессия сохранена',expired:'Срок Batch истёк',cancelled:'Batch отменён'};
+      $('job-state').textContent=names[s.phase]||s.phase;if(s.batch_id)$('job-state').textContent+=` · ID ${s.batch_id}`;if(s.error)$('job-state').textContent+=' · '+s.error;
+      renderControls(s);const pct=s.total?Math.round(s.progress/s.total*100):0;$('progress-text').textContent=`${s.progress||0} из ${s.total||0} запросов`;$('percent').textContent=`${pct}%`;$('bar').style.width=`${pct}%`;
+      if(s.logs.length!==lastLogCount){$('logs').textContent=s.logs.length?s.logs.join('\n'):'Ожидает отправки Batch…';$('logs').scrollTop=$('logs').scrollHeight;lastLogCount=s.logs.length}if(s.phase!==lastPhase){lastPhase=s.phase;await loadCatalog()}
+    }catch(e){$('server-status').textContent='Нет связи с приложением'}}
+    $('start').addEventListener('click',async()=>{const selected=[...document.querySelectorAll('.garment-check:checked')].map(x=>x.value),shots=Number($('shots').value);if(!selected.length){showError('Отметьте хотя бы одно изделие.');return}if(!confirm(`Отправить ${selected.length*shots} запросов в OpenAI Batch? Пакет обрабатывается до 24 часов; компьютер после отправки можно выключить.`))return;$('start').disabled=true;showError('Создаю Batch…');const body={...keyBody(),model:$('model').value,quality:$('quality').value,shots,start_model:Number($('start-model').value),selected_garments:selected};try{await selectionSave;await post('/api/start',body);$('api-key').value='';lastLogCount=-1;await poll()}catch(e){showError(e.message);$('start').disabled=false}});
+    $('continue').addEventListener('click',async()=>{if(!confirm('Продолжить подготовку и отправку сохранённого пакета?'))return;showError('Продолжаю подготовку…');try{await post('/api/continue',keyBody());$('api-key').value='';lastLogCount=-1;await poll()}catch(e){showError(e.message)}});
+    $('check').addEventListener('click',async()=>{showError('Проверяю статус на OpenAI…');try{await post('/api/batch/check',keyBody());await poll()}catch(e){showError(e.message)}});
+    $('download').addEventListener('click',async()=>{if(!confirm('Скачать готовые результаты в отдельную папку result2? Старые файлы в results не затрагиваются.'))return;showError('Скачиваю и сохраняю результаты…');$('download').disabled=true;try{const result=await post('/api/batch/download',keyBody());showError(`Сохранено ${result.downloaded}; ошибок ${result.failed}.`);await loadCatalog();await poll()}catch(e){showError(e.message)}finally{$('download').disabled=false}});
+    $('reset').addEventListener('click',async()=>{if(!confirm('Сбросить только состояние сессии? Файлы в results и result2 останутся. Активный Batch сбросить нельзя.'))return;try{await post('/api/reset');lastLogCount=-1;lastPhase='';await loadCatalog();await poll()}catch(e){showError(e.message)}});
+    loadCatalog().then(poll).catch(()=>{$('server-status').textContent='Нет связи с приложением'});setInterval(poll,2500);
+  </script>
+</body>
+</html>

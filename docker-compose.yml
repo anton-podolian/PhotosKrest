@@ -1,0 +1,13 @@
+services:
+  embroidery-app:
+    build: .
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - "./A20 Machine:/app/A20 Machine:ro"
+      - "./machine models:/app/machine models:ro"
+      - "./result2:/app/result2"
+      - "./промпт сучасні.txt:/app/промпт сучасні.txt:ro"
+    restart: unless-stopped

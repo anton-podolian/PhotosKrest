@@ -1,0 +1,20 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+results/
+result2/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+results
+result2
+results.rar
+result2.rar
+prompt.txt
+промпт сучасні.txt
+A20 Machine
+machine models

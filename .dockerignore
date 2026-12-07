@@ -1,0 +1,16 @@
+.git/
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+results/
+result2/
+A20 Machine/
+machine models/
+*.rar
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
