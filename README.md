@@ -1,5 +1,10 @@
 # Modern Fashion Batch Studio
 
+
+<img width="1900" height="926" alt="image" src="https://github.com/user-attachments/assets/c0366c41-d046-42d6-9c32-56ad075895c7" />
+
+
+
 Локальный сайт для отправки серий изображений через OpenAI Batch API. Запросы выполняются на стороне OpenAI; после отправки пакет продолжает обрабатываться, даже если выключить компьютер или контейнер.
 
 ## Входные папки
