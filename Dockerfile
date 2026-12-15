@@ -7,6 +7,7 @@ WORKDIR /app
 COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py ./
+COPY fashion_studio ./fashion_studio
 COPY web ./web
 
 EXPOSE 8000
